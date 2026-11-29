@@ -2,9 +2,9 @@
 document_id: university_energy_systems_and_grid_engineering_de:quellenverzeichnis
 series_id: university_energy_systems_and_grid_engineering_de:_index
 series_part: 25
-document_version: 0.1.2
+document_version: 0.1.3
 created: '2026-11-23'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Quellenverzeichnis
 author: Stephan Kühn
 document_type: Begleitmaterial
@@ -129,3 +129,15 @@ Verwendung: [M3-L2](30-M03-L02.md)
 - [ENTSO-E – ERAA 2025](https://www.entsoe.eu/eraa/2025/) · Adequacy findings; probabilistische Versorgungssicherheit · Zuletzt abgerufen: 2026-11-24
 
 Verwendung: [M6-L3](30-M06-L03.md)
+
+## Engineering and Technology History Wiki (IEEE Milestone) – Pearl Street Station, 1882 {#S18}
+
+- [Engineering and Technology History Wiki (IEEE Milestone) – Pearl Street Station, 1882](https://ethw.org/Milestones:Pearl_Street_Station,_1882) · Pearl Street 1882 und Wechselstromtransformatoren · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29
+
+Verwendung: [Einführung](10-Introduction.md)
+
+## IEA – Electricity Grids and Secure Energy Transitions: Executive summary (2023) {#S19}
+
+- [IEA – Electricity Grids and Secure Energy Transitions: Executive summary (2023)](https://www.iea.org/reports/electricity-grids-and-secure-energy-transitions/executive-summary) · Executive summary: flexible Netze, Speicher, flexible Nachfrage und Digitalisierung · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29
+
+Verwendung: [Einführung](10-Introduction.md)
