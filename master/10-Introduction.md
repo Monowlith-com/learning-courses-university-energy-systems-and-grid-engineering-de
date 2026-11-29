@@ -2,7 +2,7 @@
 document_id: "university_energy_systems_and_grid_engineering_de:introduction"
 series_id: "university_energy_systems_and_grid_engineering_de:_index"
 series_part: 1
-document_version: "0.1.1"
+document_version: "0.1.2"
 created: "2026-11-26"
 updated: "2026-11-29"
 title: "Einführung – Energiesysteme und Netztechnik"
@@ -67,6 +67,8 @@ Elektrotechnik liefert die Modelle elektrischer Betriebsmittel, Thermodynamik er
 Wetterabhängige Erzeugung, dezentrale Einspeisung und die Elektrifizierung weiterer Verbrauchsbereiche verändern den Netzbetrieb. Der IEA-Bericht Electricity Grids and Secure Energy Transitions (2023) beschreibt den Bedarf an modernisierten Netzen und flexibleren Systemen. Speicher, zeitlich verschiebbarer Verbrauch und digitale Überwachung können dazu beitragen. Ihr Nutzen hängt von Standort, Betriebsbedingungen und Netzgrenzen ab. Digitalisierung bringt zugleich Anforderungen an Datenqualität, Kommunikation und Sicherheit mit sich.
 
 ## Ausblick auf die fachliche Vertiefung {#S5}
+
+Die fachliche Vertiefung reicht von den Grundlagen über numerische Netzmodelle bis zur Analyse und Optimierung komplexer Energiesysteme. Forschungs- und Wahlvertiefungen verbinden diese Methoden mit konkreten Netzproblemen.
 
 Energie- und Netztechnik verbindet die Betrachtung von Energie und Leistung mit räumlichen Netzmodellen, zeitlichen Veränderungen und technischen Betriebsgrenzen. Erst ihr Zusammenspiel erlaubt nachvollziehbare Entscheidungen über Versorgung, Speicherung und Netzausbau. Der Kurs vermittelt theoretische Grundlagen und rechnerische Methoden; er befähigt nicht zu Arbeiten an elektrischen Anlagen. Die [Kursübersicht](20-Overview.md) zeigt den darauf aufbauenden Lernweg.
 
