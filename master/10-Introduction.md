@@ -2,9 +2,9 @@
 document_id: "university_energy_systems_and_grid_engineering_de:introduction"
 series_id: "university_energy_systems_and_grid_engineering_de:_index"
 series_part: 1
-document_version: "0.1.2"
+document_version: "0.1.3"
 created: "2026-11-26"
-updated: "2026-11-29"
+updated: "2026-12-01"
 title: "Einführung – Energiesysteme und Netztechnik"
 author: "Stephan Kühn"
 document_type: "Begleitmaterial"
@@ -74,7 +74,7 @@ Energie- und Netztechnik verbindet die Betrachtung von Energie und Leistung mit 
 
 ## Quellen {#S6}
 
-- [KIT, Institut für Elektroenergiesysteme und Hochspannungstechnik – Elektrische Energienetze](https://www.ieh.kit.edu/2448_bee.php) · Inhaltsverzeichnis EEN, Struktur der elektrischen Energieversorgung und Netzmodelle · Zuletzt abgerufen: 2026-11-23
+- [KIT, Institut für Elektroenergiesysteme und Hochspannungstechnik – Elektrische Energienetze](https://www.ieh.kit.edu/2448_bee.php) · Inhaltsverzeichnis EEN, Struktur der elektrischen Energieversorgung und Netzmodelle · Zuletzt abgerufen: 2026-12-01
 - [KIT, Elektrotechnisches Institut – Vertiefungsrichtung Elektrische Energietechnik](https://www.eti.kit.edu/730.php) · Beschreibung des Fachgebiets und der Betriebsmittel · Zuletzt abgerufen: 2026-11-23
 - [Bundesnetzagentur – Redispatch](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Netzengpassmanagement/Engpassmanagement/Redispatch/artikel.html) · Einleitung, Entlastung von Netzengpässen · Zuletzt abgerufen: 2026-11-23
 - [Engineering and Technology History Wiki (IEEE Milestone) – Pearl Street Station, 1882](https://ethw.org/Milestones:Pearl_Street_Station,_1882) · Pearl Street 1882 und Wechselstromtransformatoren · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29

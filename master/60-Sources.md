@@ -2,7 +2,7 @@
 document_id: university_energy_systems_and_grid_engineering_de:quellenverzeichnis
 series_id: university_energy_systems_and_grid_engineering_de:_index
 series_part: 87
-document_version: "0.2.17"
+document_version: "0.2.18"
 created: '2026-11-23'
 updated: "2026-12-01"
 title: Quellenverzeichnis
@@ -30,7 +30,7 @@ Nachgewiesene Hochschul-/Fachquellen für die **in dieser Version geschriebenen 
 
 ## KIT, Institut für Elektroenergiesysteme und Hochspannungstechnik {#S1}
 
-- [KIT, Institut für Elektroenergiesysteme und Hochspannungstechnik – Elektrische Energienetze](https://www.ieh.kit.edu/2448_bee.php) · Inhaltsverzeichnis EEN (WS), Abschnitte 1–5; Drehstrom, Leistungsfluss, Netze, Fehler · Zuletzt abgerufen: 2026-11-23
+- [KIT, Institut für Elektroenergiesysteme und Hochspannungstechnik – Elektrische Energienetze](https://www.ieh.kit.edu/2448_bee.php) · Inhaltsverzeichnis EEN (WS), Abschnitte 1–5; Drehstrom, Leistungsfluss, Netze, Fehler · Zuletzt abgerufen: 2026-12-01
   Alle Lektionsbelege: [Einführung](10-Introduction.md), [M1-L2](30-M01-L02.md), [M1-L3](30-M01-L03.md), [M2-L1](30-M02-L01.md), [M2-L2](30-M02-L02.md), [M2-L3](30-M02-L03.md), [M4-L1](30-M04-L01.md), [M4-L2](30-M04-L02.md), [M4-L3](30-M04-L03.md), [M5-L1](30-M05-L01.md), [M5-L2](30-M05-L02.md), [M5-L3](30-M05-L03.md), [M6-L1](30-M06-L01.md), [M7-L1](30-M07-L01.md), [M9-L1](30-M09-L01.md), [M9-L3](30-M09-L03.md)
 
 Verwendung: [M1-L2](30-M01-L02.md), [M1-L3](30-M01-L03.md), [M2-L1](30-M02-L01.md), [M2-L2](30-M02-L02.md), [M2-L3](30-M02-L03.md), [M4-L1](30-M04-L01.md), [M4-L2](30-M04-L02.md), [M4-L3](30-M04-L03.md), [M5-L1](30-M05-L01.md), [M5-L2](30-M05-L02.md), [M5-L3](30-M05-L03.md), [M6-L1](30-M06-L01.md), [M7-L1](30-M07-L01.md)
@@ -244,7 +244,7 @@ Verwendung: [M11-L1](30-M11-L01.md), [M11-L2](30-M11-L02.md), [M11-L4](30-M11-L0
 
 ## U.S. Department of Energy – Small Wind Guidebook {#S32}
 
-- [U.S. Department of Energy – Small Wind Guidebook](https://www.energy.gov/cmei/systems/windexchange/small-wind-guidebook) · Fachbezug zu Kursbelege: Small Wind Guidebook · Zuletzt abgerufen: 2026-11-25
+- [U.S. Department of Energy – Small Wind Guidebook](https://www.energy.gov/cmei/systems/windexchange/small-wind-guidebook) · Abschnitte zu Windressource, Anlagenauslegung und Netzanschluss; fachlicher Hintergrund zu Kleinwindanlagen · Zuletzt abgerufen: 2026-12-01
   Alle Lektionsbelege: [M11-L2](30-M11-L02.md)
 
 Verwendung: [M11-L2](30-M11-L02.md)
